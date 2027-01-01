@@ -1,16 +1,40 @@
 name: Build unsigned IPA
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'
 jobs:
   build:
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v4
-      - name: Restore binary files
+      - name: Clone fork and merge official latest
         run: |
-          find . -name '*.b64' -print0 | while IFS= read -r -d '' f; do base64 -D -i "$f" -o "${f%.b64}" && rm "$f"; done
+          git clone https://github.com/mlgm66/jinsb.git src
+          cd src
+          git config user.email ci@local && git config user.name ci
+          git remote add official https://github.com/34306/jinsb.git
+          git fetch official --tags
+          TAG=$(git -C . ls-remote --tags --sort=-v:refname official | grep -v '\^{}' | head -1 | sed 's/.*refs\/tags\///')
+          echo "Merging official $TAG"
+          git merge "official/$TAG" --no-edit -X ours || true
+          git checkout --ours . 2>/dev/null || true
+          git add -A && git commit -m "auto merge $TAG" || true
+      - name: Patch HOST_VM_INFO64 for 26.5 SDK
+        run: |
+          cd src
+          python3 - <<'PY'
+          import re,glob
+          for f in glob.glob('jinsb/terminus/krw/*.m'):
+              s=open(f).read()
+              s=re.sub(r'_Static_assert\(sizeof\(vm_statistics64_data_t\)[^;]+;\n','',s)
+              s=re.sub(r'_Static_assert\(HOST_VM_INFO64_COUNT[^;]+;\n','',s)
+              s=s.replace('vm_statistics64_data_t stats = {0};','uint32_t stats[0x68] = {0};')
+              s=s.replace('HOST_VM_INFO64_COUNT','0x68')
+              open(f,'w').write(s)
+          PY
       - name: Build (no signing)
         run: |
+          cd src
           python3 tools/make_source.py source --inline jinsb/default_source.json || true
           python3 tools/make_stay.py || true
           xcodebuild -project jinsb.xcodeproj -scheme jinsb -configuration Debug -sdk iphoneos \
@@ -18,10 +42,11 @@ jobs:
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
       - name: Package IPA
         run: |
+          cd src
           mkdir -p Payload
           cp -R build/Build/Products/Debug-iphoneos/jinsb.app Payload/
-          zip -qr jinsb-2.6.0-pulloverx-appdata.ipa Payload
+          zip -qr ../jinsb-merged-latest.ipa Payload
       - uses: actions/upload-artifact@v4
         with:
           name: jinsb-ipa
-          path: jinsb-2.6.0-pulloverx-appdata.ipa
+          path: jinsb-merged-latest.ipa

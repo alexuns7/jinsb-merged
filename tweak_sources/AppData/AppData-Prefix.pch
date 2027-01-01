@@ -1,0 +1,8 @@
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+#import "Headers.h"
+#import "Classes/Helpers/ADHelper.h"
+#import "Classes/Helpers/MLGMAppDataSettings.h"
+
+#define DISPATCH_AFTER(t,...) dispatch_after(dispatch_time(DISPATCH_TIME_NOW, t * NSEC_PER_SEC), dispatch_get_main_queue(), ^{ __VA_ARGS__ })
+#define IS_IPAD (UIDevice.currentDevice.userInterfaceIdiom == UIUserInterfaceIdiomPad)

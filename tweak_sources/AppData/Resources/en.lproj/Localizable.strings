@@ -1,0 +1,182 @@
+/* Common */
+"Cancel" = "Cancel";
+"Copy" = "Copy";
+"Update" = "Update";
+"Clear" = "Clear";
+"Reset" = "Reset";
+"Change" = "Change";
+"Offload" = "Offload";
+"Dismiss" = "Dismiss";
+"Okay" = "Okay";
+"Copy Path" = "Copy Path";
+"Copy Identifier" = "Copy Identifier";
+"Open in Filza" = "Open in Filza";
+"Open in Fila" = "Open in Fila";
+
+/* Status */
+"Loading..." = "Loading...";
+"Clearing..." = "Clearing...";
+"Cleared!" = "Cleared!";
+"Failed" = "Failed";
+"Updated!" = "Updated!";
+"Reset!" = "Reset!";
+"Copied to clipboard" = "Copied to clipboard";
+
+/* Main */
+"Bundle" = "Bundle";
+"Data" = "Data";
+"Containers" = "Containers";
+"App Groups" = "App Groups";
+"App Group" = "App Group";
+"Manage" = "Manage";
+"More Info" = "More Info";
+"Update Badge" = "Update\nBadge";
+"Clear Caches" = "Clear\nCaches";
+"Clear App Data" = "Clear App Data";
+"Reset Permissions" = "Reset Permissions";
+"Offload App" = "Offload App";
+
+/* Badge */
+"Badges" = "Badges";
+"Update or clear the app badges count" = "Update or clear the app badges count";
+"Badge Count" = "Badge Count";
+
+/* Confirmations */
+"This will clear all the app permissions to access your Contacts, Photos, Camera, etc.\nNext time you use the app it will ask you again to grant permissions." = "This will clear all the app permissions to access your Contacts, Photos, Camera, etc.\nNext time you use the app it will ask you again to grant permissions.";
+
+/* More Info */
+"Back" = "Back";
+"Expanded" = "Expanded";
+"Collapsed" = "Collapsed";
+"Internal Version" = "Internal Version";
+"Minimum iOS Version" = "Minimum iOS Version";
+"Platform Build Version" = "Platform Build Version";
+"MORE INFO" = "MORE INFO";
+"URL SCHEMES (%td)" = "URL SCHEMES (%td)";
+"QUERIES SCHEMES (%td)" = "QUERIES SCHEMES (%td)";
+"ACTIVITY TYPES (%td)" = "ACTIVITY TYPES (%td)";
+"BACKGROUND MODES (%td)" = "BACKGROUND MODES (%td)";
+"ENTITLEMENTS (%td)" = "ENTITLEMENTS (%td)";
+
+/* Data View */
+"Not an Application" = "Not an Application";
+"No Bundle Identifier" = "No Bundle Identifier";
+"Rename" = "Rename";
+"Enter an app icon name" = "Enter an app icon name";
+"Icon Name" = "Icon Name";
+
+/* Helper */
+"Install Filza or Fila to open the selected directory." = "Install Filza or Fila to open the selected directory.";
+"Install %@ to open the selected directory." = "Install %@ to open the selected directory.";
+"Could not open the selected directory in %@." = "Could not open the selected directory in %@.";
+
+/* Appearance */
+"Dark" = "Dark";
+"Light" = "Light";
+"Automatic" = "Automatic";
+"N/A" = "N/A";
+
+/* Preferences */
+"View & Manage Apps Data from Homescreen" = "View & manage app data from the Home Screen";
+"Swipe Up on Icon" = "Swipe Up on Icon";
+"Long Press on Icon" = "Long Press on Icon";
+"Appearance" = "Appearance";
+"Open Directories on Tap" = "Open Directories on Tap";
+"Applies to app folders, data folders, and app groups. Long press a folder to choose how to open it." = "Applies to app folders, data folders, and app groups. Long press a folder to choose how to open it.";
+"Install Filza or Fila to open folders. Long press a folder to copy its path." = "Install Filza or Fila to open folders. Long press a folder to copy its path.";
+"Source Code" = "Source Code";
+"Open Methods" = "Open Methods";
+"Original Developer" = "Original Developer";
+"Current Maintainer" = "Current Maintainer";
+"Swipe up on an app icon, or long press it and choose AppData from the context menu." = "Swipe up on an app icon, or long press it and choose AppData from the context menu.";
+
+/* Downgrade */
+"Downgrade App" = "Downgrade App";
+"Install a newer or older version." = "Install a newer or older version.";
+"From Server" = "From Server";
+"Custom Version" = "Custom Version";
+"Enter the version ID to install" = "Enter the version ID to install";
+"Version ID" = "Version ID";
+"Downgrade" = "Downgrade";
+"Upgrade" = "Upgrade";
+"Current" = "Current";
+"Install" = "Install";
+"Unknown Version" = "Unknown Version";
+"Please enter a valid version ID" = "Please enter a valid version ID";
+"Input Error" = "Input Error";
+"Unknown error" = "Unknown error";
+"Fetch Failed" = "Fetch Failed";
+"Failed to fetch version history" = "Failed to fetch version history";
+"This version is already installed." = "This version is already installed.";
+"This version ID was not found for this app." = "This version ID was not found for this app.";
+"Invalid Version ID" = "Invalid Version ID";
+"Select Version" = "Select Version";
+"Verifying" = "Verifying";
+"Requesting" = "Requesting";
+"No version history found" = "No version history found";
+"Tried all supported App Store regions but couldn't find this app" = "Tried all supported App Store regions but couldn't find this app";
+"Verification Failed" = "Verification Failed";
+"This process could not read App Store account information. Your sign-in status could not be determined. No installation request was sent." = "This process could not read App Store account information. Your sign-in status could not be determined. No installation request was sent.";
+"The system did not return an eligible account for purchase verification. No installation request was sent." = "The system did not return an eligible account for purchase verification. No installation request was sent.";
+"Couldn't read the purchaser account for this app. Make sure it came from the App Store." = "Couldn't read the purchaser account for this app. Make sure it came from the App Store.";
+"Account mismatch.\nPurchaser: %@\nSigned in: %@" = "Account mismatch.\nPurchaser: %@\nSigned in: %@";
+"Switch Account" = "Switch Account";
+"Switch Apple ID" = "Switch Apple ID";
+"Choose an account to verify the purchase" = "Choose an account to verify the purchase";
+"Switch to %@" = "Switch to %@";
+"OK" = "OK";
+
+/* Custom Icon */
+"Change Icon" = "Change Icon";
+"Choose from Photos" = "Choose from Photos";
+"Restore Default Icon" = "Restore Default Icon";
+"Could not fetch app data.\n\nError: Icon image view has no owner accessor." = "Could not fetch app data.\n\nError: Icon image view has no owner accessor.";
+"Could not fetch app data.\n\nError: Could not find the owning icon view." = "Could not fetch app data.\n\nError: Could not find the owning icon view.";
+"Could not fetch app data.\n\nError: Could not find the presenting view controller." = "Could not fetch app data.\n\nError: Could not find the presenting view controller.";
+"Could not fetch app data.\n\nError: Icon has no application bundle identifier." = "Could not fetch app data.\n\nError: Icon has no application bundle identifier.";
+"Icon unavailable" = "Icon unavailable";
+"Function Label Order" = "Function Label Order";
+"Defaults" = "Defaults";
+"Install and enable PullOver X with support for external requests." = "Install and enable PullOver X with support for external requests.";
+"PullOver X is unavailable. Enable it and make sure its floating window is visible." = "PullOver X is unavailable. Enable it and make sure its floating window is visible.";
+"PullOver X cannot host this application." = "PullOver X cannot host this application.";
+"PullOver X is handling another request. Try again shortly." = "PullOver X is handling another request. Try again shortly.";
+"PullOver X timed out. Try again shortly." = "PullOver X timed out. Try again shortly.";
+"Unable to open this application in PullOver X." = "Unable to open this application in PullOver X.";
+"Restore Default Order" = "Reset";
+"Drag the handles to reorder. Top to bottom here is left to right in the panel. Changes are saved automatically and applied when you reopen the panel." = "Drag the handles to reorder. Top to bottom here is left to right in the panel. Changes are saved automatically and applied when you reopen the panel.";
+"Unable to Save Function Order" = "Unable to save the function label order. Please try again.";
+
+"This will clear the contents of Library, Documents, and tmp in the app's data container and reset its permissions. App Groups will not be changed." = "This will clear the contents of Library, Documents, and tmp in the app's data container and reset its permissions. App Groups will not be changed.";
+"This removes the app to free up storage but keeps its documents, data, and Home Screen icon. Tap the icon to download it again if it is still available in the App Store." = "This removes the app to free up storage but keeps its documents, data, and Home Screen icon. Tap the icon to download it again if it is still available in the App Store.";
+"Could not run the permissions helper. If this persists, reinstall AppData." = "Could not run the permissions helper. If this persists, reinstall AppData.";
+"App data was cleared, but permissions could not be reset.\n%@" = "App data was cleared, but permissions could not be reset.\n%@";
+"Unavailable" = "Unavailable";
+"Keep Data" = "Keep Data";
+"Open Hosted" = "Open Hosted";
+"PullOverX" = "PullOverX";
+
+"Could not open the App Store." = "Could not open the App Store.";
+"This will clear Library, Documents, and tmp in the app's data container. Permissions and App Groups will not be changed." = "This will clear Library, Documents, and tmp in the app's data container. Permissions and App Groups will not be changed.";
+"This system cannot verify the original purchase. The installed app has not been changed." = "This system cannot verify the original purchase. The installed app has not been changed.";
+"This system does not support installing this version." = "This system does not support installing this version.";
+"App Store services are unavailable in this process. No installation request was sent." = "App Store services are unavailable in this process. No installation request was sent.";
+"Could not verify the app's running state. Its data was not changed." = "Could not verify the app's running state. Its data was not changed.";
+"The app or its process changed. Its data was not changed." = "The app or its process changed. Its data was not changed.";
+"Timed out waiting for the app to stop. Its data was not changed." = "Timed out waiting for the app to stop. Its data was not changed.";
+"Could not stop the app. Its data was not changed." = "Could not stop the app. Its data was not changed.";
+"Sign in to the App Store with the original purchasing account and try again." = "Sign in to the App Store with the original purchasing account and try again.";
+"File manager" = "File manager";
+"Keep at least one way to open AppData enabled. The file manager preference applies when both Filza and Fila are installed." = "Keep at least one way to open AppData enabled. The file manager preference applies when both Filza and Fila are installed.";
+
+"Save" = "Save";
+"Restore Default Name" = "Restore Default Name";
+"Use a name of up to 128 characters without line breaks." = "Use a name of up to 128 characters without line breaks.";
+"Choose a valid image smaller than 16 MB." = "Choose a valid image smaller than 16 MB.";
+"The custom icon folder has unsafe ownership or permissions." = "The custom icon folder has unsafe ownership or permissions.";
+"The custom icon file is invalid." = "The custom icon file is invalid.";
+"Could not save the custom icon." = "Could not save the custom icon.";
+"Invalid app identifier." = "Invalid app identifier.";
+"Icon customization is unavailable on this system." = "Icon customization is unavailable on this system.";
+"Name customization is unavailable on this system." = "Name customization is unavailable on this system.";
+"The system photo picker is unavailable." = "The system photo picker is unavailable.";

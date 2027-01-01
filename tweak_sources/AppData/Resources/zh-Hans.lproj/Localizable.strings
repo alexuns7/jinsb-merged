@@ -1,0 +1,182 @@
+/* Common */
+"Cancel" = "取消";
+"Copy" = "拷贝";
+"Update" = "更新";
+"Clear" = "清除";
+"Reset" = "重置";
+"Change" = "更改";
+"Offload" = "卸载";
+"Dismiss" = "关闭";
+"Okay" = "好的";
+"Copy Path" = "拷贝路径";
+"Copy Identifier" = "拷贝标识符";
+"Open in Filza" = "在 Filza 中打开";
+"Open in Fila" = "在 Fila 打开";
+
+/* Status */
+"Loading..." = "加载中…";
+"Clearing..." = "清除中…";
+"Cleared!" = "已清除！";
+"Failed" = "失败";
+"Updated!" = "已更新！";
+"Reset!" = "已重置！";
+"Copied to clipboard" = "已拷贝到剪贴板";
+
+/* Main */
+"Bundle" = "应用目录";
+"Data" = "数据目录";
+"Containers" = "容器";
+"App Groups" = "应用群组";
+"App Group" = "应用群组";
+"Manage" = "管理";
+"More Info" = "更多信息";
+"Update Badge" = "修改角标";
+"Clear Caches" = "清理缓存";
+"Clear App Data" = "清理数据";
+"Reset Permissions" = "重置权限";
+"Offload App" = "卸载应用";
+
+/* Badge */
+"Badges" = "角标";
+"Update or clear the app badges count" = "更新或清除应用的角标数字";
+"Badge Count" = "角标数字";
+
+/* Confirmations */
+"This will clear all the app permissions to access your Contacts, Photos, Camera, etc.\nNext time you use the app it will ask you again to grant permissions." = "这将清除应用访问通讯录、照片、相机等的所有权限。\n下次使用该应用时会再次请求授权。";
+
+/* More Info */
+"Back" = "返回";
+"Expanded" = "已展开";
+"Collapsed" = "已收起";
+"Internal Version" = "应用内部版本";
+"Minimum iOS Version" = "最低 iOS 版本";
+"Platform Build Version" = "平台编译版本";
+"MORE INFO" = "更多信息";
+"URL SCHEMES (%td)" = "URL 方案 (%td)";
+"QUERIES SCHEMES (%td)" = "查询方案 (%td)";
+"ACTIVITY TYPES (%td)" = "活动类型 (%td)";
+"BACKGROUND MODES (%td)" = "后台模式 (%td)";
+"ENTITLEMENTS (%td)" = "授权标识 (%td)";
+
+/* Data View */
+"Not an Application" = "非应用程序";
+"No Bundle Identifier" = "无 Bundle 标识符";
+"Rename" = "重命名";
+"Enter an app icon name" = "输入应用图标名称";
+"Icon Name" = "图标名称";
+
+/* Helper */
+"Install Filza or Fila to open the selected directory." = "请安装 Filza 或 Fila 以打开所选目录。";
+"Install %@ to open the selected directory." = "请安装 %@ 以打开所选目录。";
+"Could not open the selected directory in %@." = "无法在 %@ 中打开所选目录。";
+
+/* Appearance */
+"Dark" = "深色";
+"Light" = "浅色";
+"Automatic" = "自动";
+"N/A" = "不可用";
+
+/* Preferences */
+"View & Manage Apps Data from Homescreen" = "从主屏幕查看与管理应用数据";
+"Swipe Up on Icon" = "上滑图标";
+"Long Press on Icon" = "长按图标";
+"Appearance" = "外观";
+"Open Directories on Tap" = "轻点目录时打开";
+"Applies to app folders, data folders, and app groups. Long press a folder to choose how to open it." = "适用于应用目录、数据目录和应用群组。长按目录可临时选择打开方式。";
+"Install Filza or Fila to open folders. Long press a folder to copy its path." = "安装 Filza 或 Fila 后即可打开目录。长按目录仍可拷贝路径。";
+"Source Code" = "源代码";
+"Open Methods" = "打开方式";
+"Original Developer" = "原开发者";
+"Current Maintainer" = "当前维护";
+"Swipe up on an app icon, or long press it and choose AppData from the context menu." = "上滑应用图标，或长按图标并在快捷菜单中选择 AppData，即可打开面板。";
+
+/* Downgrade */
+"Downgrade App" = "降级应用";
+"Install a newer or older version." = "可升级或降级到指定版本。";
+"From Server" = "从服务器获取";
+"Custom Version" = "自定义版本号";
+"Enter the version ID to install" = "请输入要安装的版本 ID";
+"Version ID" = "版本 ID";
+"Downgrade" = "降级";
+"Upgrade" = "升级";
+"Current" = "当前";
+"Install" = "安装";
+"Unknown Version" = "未知版本";
+"Please enter a valid version ID" = "请输入有效的版本 ID";
+"Input Error" = "输入错误";
+"Unknown error" = "未知错误";
+"Fetch Failed" = "获取失败";
+"Failed to fetch version history" = "获取历史版本失败";
+"This version is already installed." = "已安装该版本。";
+"This version ID was not found for this app." = "该应用的版本列表中未找到这个 ID。";
+"Invalid Version ID" = "无效的版本 ID";
+"Select Version" = "选择版本";
+"Verifying" = "验证中";
+"Requesting" = "请求中";
+"No version history found" = "未找到历史版本记录";
+"Tried all supported App Store regions but couldn't find this app" = "已尝试所有支持的 App Store 地区，仍未找到该应用";
+"Verification Failed" = "验证失败";
+"This process could not read App Store account information. Your sign-in status could not be determined. No installation request was sent." = "当前进程无法读取 App Store 账号信息，无法确认登录状态。未发送安装请求。";
+"The system did not return an eligible account for purchase verification. No installation request was sent." = "系统未返回可用于购买验证的账号。未发送安装请求。";
+"Couldn't read the purchaser account for this app. Make sure it came from the App Store." = "无法读取该应用的购买者账号信息，请确认应用来源于 App Store。";
+"Account mismatch.\nPurchaser: %@\nSigned in: %@" = "账号不匹配。\n购买者：%@\n当前登录：%@";
+"Switch Account" = "切换账号";
+"Switch Apple ID" = "切换 Apple ID";
+"Choose an account to verify the purchase" = "请选择用于验证购买记录的账号";
+"Switch to %@" = "切换到 %@";
+"OK" = "确定";
+
+/* Custom Icon */
+"Change Icon" = "更换图标";
+"Choose from Photos" = "从相册选择";
+"Restore Default Icon" = "恢复默认图标";
+"Could not fetch app data.\n\nError: Icon image view has no owner accessor." = "无法获取应用数据。\n\n错误：图标图像视图缺少所属图标接口。";
+"Could not fetch app data.\n\nError: Could not find the owning icon view." = "无法获取应用数据。\n\n错误：找不到所属图标视图。";
+"Could not fetch app data.\n\nError: Could not find the presenting view controller." = "无法获取应用数据。\n\n错误：找不到用于显示面板的视图控制器。";
+"Could not fetch app data.\n\nError: Icon has no application bundle identifier." = "无法获取应用数据。\n\n错误：图标没有应用 Bundle ID。";
+"Icon unavailable" = "图标不可用";
+"Function Label Order" = "功能标签顺序";
+"Defaults" = "恢复默认设置";
+"Install and enable PullOver X with support for external requests." = "请安装并启用支持外部调用的 PullOver X。";
+"PullOver X is unavailable. Enable it and make sure its floating window is visible." = "PullOver X 当前不可用，请先启用插件，并确认悬浮窗口未被隐藏。";
+"PullOver X cannot host this application." = "PullOver X 无法托管此应用。";
+"PullOver X is handling another request. Try again shortly." = "PullOver X 正在处理其他请求，请稍后重试。";
+"PullOver X timed out. Try again shortly." = "PullOver X 打开超时，请稍后重试。";
+"Unable to open this application in PullOver X." = "无法在 PullOver X 中打开此应用。";
+"Restore Default Order" = "恢复默认";
+"Drag the handles to reorder. Top to bottom here is left to right in the panel. Changes are saved automatically and applied when you reopen the panel." = "拖动右侧手柄调整顺序。列表从上到下对应面板从左到右，调整后自动保存，重新打开面板即可生效。";
+"Unable to Save Function Order" = "无法保存功能标签顺序，请重试。";
+
+"This will clear the contents of Library, Documents, and tmp in the app's data container and reset its permissions. App Groups will not be changed." = "将清空应用数据容器内 Library、Documents 和 tmp 的内容，并重置应用权限。不会更改应用群组。";
+"This removes the app to free up storage but keeps its documents, data, and Home Screen icon. Tap the icon to download it again if it is still available in the App Store." = "将移除应用程序以释放空间，但保留文稿、数据和桌面图标。若应用仍在 App Store 上架，可点击图标重新下载并继续使用原有数据。";
+"Could not run the permissions helper. If this persists, reinstall AppData." = "无法运行权限辅助程序；若持续出现，请重新安装 AppData。";
+"App data was cleared, but permissions could not be reset.\n%@" = "应用数据已清理，但权限未能重置。\n%@";
+"Unavailable" = "不可用";
+"Keep Data" = "保留数据";
+"Open Hosted" = "托管打开";
+"PullOverX" = "PullOverX";
+
+"Could not open the App Store." = "无法打开 App Store。";
+"This will clear Library, Documents, and tmp in the app's data container. Permissions and App Groups will not be changed." = "将清理应用数据目录中的 Library、Documents 和 tmp。应用权限和应用群组数据将保留。";
+"This system cannot verify the original purchase. The installed app has not been changed." = "系统无法验证原购买记录，已保留当前安装的应用。";
+"This system does not support installing this version." = "当前系统不支持安装此版本。";
+"App Store services are unavailable in this process. No installation request was sent." = "当前进程无法使用 App Store 服务，未发送安装请求。";
+"Could not verify the app's running state. Its data was not changed." = "无法确认应用的运行状态，未更改其数据。";
+"The app or its process changed. Its data was not changed." = "应用或进程已发生变化，未更改其数据。";
+"Timed out waiting for the app to stop. Its data was not changed." = "等待应用停止超时，未更改其数据。";
+"Could not stop the app. Its data was not changed." = "无法停止应用，未更改其数据。";
+"Sign in to the App Store with the original purchasing account and try again." = "请使用最初购买此应用的账号登录 App Store，然后重试。";
+"File manager" = "文件管理器";
+"Keep at least one way to open AppData enabled. The file manager preference applies when both Filza and Fila are installed." = "请至少保留一种打开 AppData 的方式。同时安装 Filza 和 Fila 时，轻点目录将使用所选的文件管理器。";
+
+"Save" = "保存";
+"Restore Default Name" = "恢复默认名称";
+"Use a name of up to 128 characters without line breaks." = "名称请使用不超过 128 个字符，且不要包含换行。";
+"Choose a valid image smaller than 16 MB." = "请选择小于 16 MB 的有效图片。";
+"The custom icon folder has unsafe ownership or permissions." = "自定义图标目录的所有者或权限不安全。";
+"The custom icon file is invalid." = "自定义图标文件无效。";
+"Could not save the custom icon." = "无法保存自定义图标。";
+"Invalid app identifier." = "应用标识无效。";
+"Icon customization is unavailable on this system." = "当前系统的图标自定义接口不可用。";
+"Name customization is unavailable on this system." = "当前系统的名称自定义接口不可用。";
+"The system photo picker is unavailable." = "系统照片选择器不可用。";
